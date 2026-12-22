@@ -9,6 +9,7 @@ Status: in progress, started 22.12.2026
 | Member | GitHub | Responsible for |
 |---|---|---|
 | Togzhan | @tohhhhhhha | Repository, README, Ubuntu node, bash onboarding and inventory, Linux runbook |
+| Ayaulym | @aamangeldykyzyy | Windows node, PowerShell onboarding and inventory, Windows runbook |
 
 ## Planned environment
 
