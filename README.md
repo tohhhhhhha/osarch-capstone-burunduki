@@ -17,7 +17,7 @@ Status: in progress, started 22.12.2026
 | Host | OS | IP | Mask | Gateway | DNS |
 |---|---|---|---|---|---|
 | srv01 | Ubuntu Server 24.04 | 192.168.60.10 | 255.255.255.0 | none on the lab network | hosts file |
-| ws01 | Windows 11 Pro | 192.168.60.21 | 255.255.255.0 | none | hosts file |
+| ws01 | Windows 11 Enterprise Evaluation | 192.168.60.21 | 255.255.255.0 | none | hosts file |
 
 ## Repository
 
